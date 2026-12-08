@@ -1,0 +1,7 @@
+step,count
+Raw records,8521
+Removed: empty text,63
+Removed: duplicates,601
+Removed: under 3 words,1166
+Removed: wrong language,695
+Removed: too short after cleaning,43

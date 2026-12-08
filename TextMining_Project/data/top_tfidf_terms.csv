@@ -1,0 +1,7 @@
+language,sentiment,top TF-IDF terms
+english,Negative,"game, not, like, dlc, no, story, play, good, get, time, really, even"
+english,Positive,"game, good, story, 10, great, fun, not, one, best, like, play, love"
+french,Negative,"jeu, pas, ne, plus, ça, tout, trop, jeux, très, si, fait, vraiment"
+french,Positive,"jeu, très, bien, pas, jeux, bon, plus, histoire, incroyable, tout, très bon, excellent"
+german,Negative,"nicht, spiel, leider, einfach, mehr, noch, mal, keine, story, game, immer, spielen"
+german,Positive,"spiel, game, story, macht, gut, einfach, 10, nicht, spaß, gutes, super, teil"

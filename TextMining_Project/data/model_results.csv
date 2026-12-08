@@ -1,0 +1,13 @@
+model,language,CV macro F1,accuracy,precision,recall,macro F1
+Naive Bayes,english,0.789,0.831,0.856,0.795,0.809
+Naive Bayes,french,0.735,0.805,0.84,0.73,0.75
+Naive Bayes,german,0.747,0.825,0.844,0.762,0.783
+Logistic Regression,english,0.82,0.846,0.838,0.844,0.84
+Logistic Regression,french,0.842,0.82,0.799,0.808,0.803
+Logistic Regression,german,0.818,0.843,0.824,0.835,0.828
+Linear SVM,english,0.826,0.829,0.823,0.814,0.818
+Linear SVM,french,0.845,0.842,0.825,0.825,0.825
+Linear SVM,german,0.819,0.843,0.825,0.829,0.826
+Random Forest,english,0.775,0.811,0.804,0.794,0.798
+Random Forest,french,0.774,0.808,0.796,0.764,0.776
+Random Forest,german,0.777,0.808,0.786,0.804,0.793

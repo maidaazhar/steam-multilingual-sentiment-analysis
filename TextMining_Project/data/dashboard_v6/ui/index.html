@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<title>Made in France, Judged by the World · Steam Multilingual Sentiment Analytics</title>
+<script>
+  /* pick the theme before the first paint: saved choice, else the OS preference */
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem("mfjw-theme"); } catch (e) { t = null; }
+    if (t !== "light" && t !== "dark") t = (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", t);
+  })();
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hud" id="hud">
+  <div class="brand"><span class="mark"><i class="b-fr"></i><i style="background:var(--surface)"></i><i class="b-neg"></i></span>
+    <div><b>Judged by the World</b><small>STEAM · EN FR DE</small></div></div>
+  <nav class="zones" id="zones"></nav>
+  <div class="grow"></div>
+  <div class="seg" id="langSeg"></div>
+  <div class="games" id="games"></div>
+  <button class="icon-btn" id="reset" hidden data-tip="Reset filters"></button>
+  <span class="sep"></span>
+  <button class="icon-btn" id="inspBtn" data-tip="Inspector · I"></button>
+  <button class="icon-btn" id="themeBtn"></button>
+  <span class="status" id="status" data-tip=""><span class="dot"></span>Offline · Ready</span>
+</header>
+
+<main class="stage" id="stage">
+  <!-- skeletons, shaped like the first zone, until the data and fonts are ready -->
+  <div class="skel" style="grid-column: span 4"><i class="w4"></i><i class="w7"></i><i class="blk"></i></div>
+  <div class="skel" style="grid-column: span 8"><i class="w4"></i><i class="blk"></i></div>
+  <div class="skel" style="grid-column: span 7"><i class="w4"></i><i class="blk"></i></div>
+  <div class="skel" style="grid-column: span 5"><i class="w4"></i><i class="blk"></i></div>
+  <div class="skel" style="grid-column: span 5"><i class="w4"></i><i class="blk"></i></div>
+  <div class="skel" style="grid-column: span 7"><i class="w4"></i><i class="blk"></i></div>
+</main>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Review and token inspector">
+  <header><b>Inspector</b><span class="hits" id="hits"></span><button class="icon-btn sm" id="drClose" data-tip="Close · Esc"></button></header>
+  <div class="dsec"><div class="seg" id="drTab"></div></div>
+  <div id="drReviews" style="display:flex; flex-direction:column; flex:1; min-height:0">
+    <div class="dsec">
+      <label class="search"><span id="qIcon"></span><input id="q" placeholder="Search reviews, any language"></label>
+      <div class="rowf"><div class="seg" id="dLang"></div><div class="seg" id="dLabel"></div></div>
+    </div>
+    <div class="list" id="list"></div>
+    <div class="dsel" id="sel"></div>
+  </div>
+  <div id="drOwn" style="display:none; flex-direction:column; flex:1; min-height:0">
+    <div class="dsec">
+      <div class="rowf"><div class="seg" id="cLang"></div></div>
+      <textarea id="ctext" placeholder="Paste a review in English, French or German"></textarea>
+      <button class="btn" id="cbtn">Inspect text</button>
+    </div>
+    <div class="dsel" id="own"></div>
+  </div>
+</aside>
+<div class="modal" id="modal"></div>
+<div class="tip" id="tip"></div>
+<div class="toasts" id="toasts"></div>
+
+<script src="qrc:///qtwebchannel/qwebchannel.js"></script>
+<script src="../../plotly.min.js"></script>
+<script src="data.js"></script>
+<script src="icons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
