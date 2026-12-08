@@ -9,5 +9,9 @@ if not exist "%DATA%\dashboard_v6\app.py" (
   exit /b 1
 )
 cd /d "%DATA%"
-"C:\Users\maida\AppData\Local\Programs\Python\Python313\python.exe" -u "dashboard_v6\app.py"
+if exist "%ROOT%.venv\Scripts\python.exe" (
+  "%ROOT%.venv\Scripts\python.exe" -u "dashboard_v6\app.py"
+) else (
+  py -3.13 -u "dashboard_v6\app.py"
+)
 if errorlevel 1 pause
